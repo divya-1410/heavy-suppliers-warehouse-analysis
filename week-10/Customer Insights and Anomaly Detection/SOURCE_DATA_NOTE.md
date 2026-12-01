@@ -1,0 +1,1 @@
+The analysis was performed on the conversation-uploaded `stock_ledger.csv` (237,230 rows, 9 original columns). The raw source file is not duplicated in this package. Keep the original CSV in the project's data/source area if repository policy permits.

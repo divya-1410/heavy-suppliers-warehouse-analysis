@@ -1,0 +1,13 @@
+metric,value,unit
+Total adjustment records,2454.0,Records
+Share of all ledger movements,1.0344391518779243,Percent
+Positive adjustment records,1219.0,Records
+Negative adjustment records,1222.0,Records
+Unclassified first-in-sequence adjustments,13.0,Records
+Positive adjustment units,33269.0,Units
+Negative adjustment units,33300.0,Units
+Net classified adjustment quantity,-31.0,Units
+Average recorded adjustment quantity,27.29828850855746,Units per adjustment
+Minimum recorded adjustment quantity,5.0,Units
+Maximum recorded adjustment quantity,50.0,Units
+Product-branch-date clusters with multiple adjustments,10.0,Clusters

@@ -1,0 +1,9 @@
+topic,observation,qualification
+Cohort coverage,2019-01 to 2019-12,12 monthly cohorts supplied
+Period columns,0 to 71,Up to 72 periods since cohort month
+Baseline,100% at period 0,As shown in supplied table
+Observed behaviour,Some percentages increase after earlier declines,Not compatible with strictly cumulative retention
+Likely interpretation,Period-specific activity / repeat purchase measure,Inference only; formula not supplied
+Blank cells,Unavailable / not provided,Do not convert to 0%
+Cohort size,Appears to vary substantially,Approximate sizes inferred from percentage increments; not verified
+Formula provenance,Unavailable,"Cannot confirm numerator, denominator, activity definition, or observation window"

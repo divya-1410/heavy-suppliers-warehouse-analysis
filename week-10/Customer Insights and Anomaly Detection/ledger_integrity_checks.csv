@@ -1,0 +1,19 @@
+check,result,interpretation
+Ledger records,237230,Observed
+Columns,10,Original source columns; derived fields excluded
+Distinct products,30,Observed
+Distinct branches,6,Observed
+Product-branch combinations,180,Observed
+First movement records without prior ledger balance,180,Opening balance unavailable; not raw missing data
+Raw missing cells,0,Source CSV only
+Duplicate movement IDs,0,Duplicate instances
+Exact duplicate rows,0,Exact source-row duplicates
+Invalid movement dates,0,Date parsing failures
+Out-of-order dates within product-branch sequences,0,Checked in source row order
+Negative quantities,0,Source quantity field
+Zero quantities,0,Source quantity field
+Negative running balances,0,Source running balance field
+Movement/reference mismatches,0,"Expected IN=PO, OUT=SO, ADJUSTMENT=ADJ"
+IN movement balance reconciliations,127590,Expected balance change = +quantity
+OUT movement balance reconciliations,107019,Expected balance change = -quantity
+Checkable adjustment balance reconciliations,2441,Expected absolute balance change = quantity

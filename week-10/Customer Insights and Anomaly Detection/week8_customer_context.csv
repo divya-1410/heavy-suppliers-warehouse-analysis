@@ -1,0 +1,9 @@
+metric,value,qualification
+Sales line records,130402.0,Week 8 reported metric
+Distinct orders,20000.0,Week 8 reported metric
+Customers,500.0,Week 8 reported metric
+Delivered orders,18033.0,"90.17% of 20,000 orders"
+Cancelled orders,1967.0,"9.84% of 20,000 orders"
+Delivered pre-GST sales value,22958987430.0,Currency units as represented in source project; confirm formatting/currency before external publication
+Historical repeat purchase rate,100.0,"Week 8 reported metric; historical dataset measure, not future guarantee"
+Potential at-risk customers,134.0,"26.8%; purchase-gap heuristic, not confirmed churn"

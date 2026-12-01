@@ -1,0 +1,11 @@
+product_id,branch_id,movement_date,adjustment_records,total_adjustment_quantity_units,negative_adjustments,positive_adjustments
+P030,AHM001,2020-11-01,2,83,2,0
+P013,CHN001,2022-07-06,2,72,1,1
+P021,PUN001,2020-10-26,2,70,0,2
+P025,CHN001,2023-10-16,2,69,2,0
+P030,KOL001,2019-11-19,2,51,0,2
+P001,DEL001,2019-05-24,2,43,0,2
+P027,CHN001,2019-01-03,2,35,0,1
+P015,HYD001,2020-03-30,2,32,2,0
+P015,PUN001,2023-09-03,2,20,1,1
+P015,HYD001,2020-12-28,2,15,2,0
