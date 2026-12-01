@@ -1,0 +1,9 @@
+supplier_id,Purchase_Value,Purchase_Orders,supplier_name,Supplier_Label
+SUP0001,43664270006.090004,2944,Shenzhen OEM Supplies,Shenzhen OEM Supplies
+SUP0002,41814821322.52,2937,Guangzhou Local Vendor Supplies,Guangzhou Local Vendor Supplies
+SUP0003,43657994600.35,3033,Shanghai Distributor Supplies,Shanghai Distributor Supplies
+SUP0004,42427550782.14,2966,Ningbo Distributor Supplies,Ningbo Distributor Supplies
+SUP0005,44748497243.67,3044,Tianjin OEM Supplies,Tianjin OEM Supplies
+SUP0006,43243725354.91,3038,Qingdao Distributor Supplies,Qingdao Distributor Supplies
+SUP0007,43632412424.6,3028,Suzhou Local Vendor Supplies,Suzhou Local Vendor Supplies
+SUP0008,43432705804.86,3010,Hangzhou OEM Supplies,Hangzhou OEM Supplies

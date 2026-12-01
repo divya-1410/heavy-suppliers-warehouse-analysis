@@ -1,0 +1,31 @@
+product_id,total_quantity,total_revenue,total_orders,product_name,category
+P015,45222,5381418000,3773,Engine Block EB-600,Engine
+P014,45035,3760422500,3838,Transmission Assembly TA-800,Transmission
+P021,46364,2142016800,3873,Boom Cylinder BC-400,Hydraulic
+P019,45971,1829645800,3849,Swing Motor SWM-350,Hydraulic
+P004,45575,1813885000,3781,Track Chain TC-45,Undercarriage
+P010,46964,1639043600,3933,Turbocharger TB-900,Engine
+P011,46612,1286491200,3982,Hydraulic Cylinder HC-200,Hydraulic
+P001,45389,1112030500,3854,Hydraulic Pump HP-300,Hydraulic
+P030,45897,1005144300,3856,Fuel Pump FP-350,Engine
+P022,45819,774341100,3892,Control Valve CV-75,Hydraulic
+P009,44946,669695400,3784,Starter Motor SM-700,Electrical
+P023,44437,575459150,3754,Idler Wheel IW-55,Undercarriage
+P006,46731,523387200,3936,Alternator ALT-500,Electrical
+P018,45027,508805100,3839,Wheel Rim WR-24,Undercarriage
+P016,46306,472321200,3934,Radiator RD-250,Cooling
+P024,44022,453426600,3762,Track Roller TR-60,Undercarriage
+P005,45026,380469700,3840,Fuel Injector FI-220,Engine
+P025,45598,357944300,3853,Cabin Glass CG-20,Cabin
+P029,47066,185910700,3882,Pressure Sensor PS-90,Sensors
+P012,45972,112631400,3883,Brake Pad BP-40,Brakes
+P028,46164,103869000,3917,Light Assembly LA-18,Electrical
+P007,46468,67378600,3906,Hydraulic Hose HH-60,Hydraulic
+P013,44081,63917450,3783,Seal Kit SK-15,Seals
+P003,45684,57105000,3895,Air Filter AF-120,Filters
+P020,45340,52141000,3823,Pivot Pin PP-12,Pins & Bushes
+P002,45342,32646240,3861,Engine Oil Filter OF-90,Filters
+P008,45376,26318080,3860,Bucket Tooth BT-10,Attachments
+P017,45578,23700560,3913,Fan Belt FB-30,Belts
+P027,45678,21925440,3860,O-Ring Set OR-50,Seals
+P026,44844,13901640,3823,Grease Cartridge GC-5,Lubricants

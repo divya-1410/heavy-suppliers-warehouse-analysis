@@ -1,0 +1,16 @@
+KPI,Value,Unit
+Total Revenue,25447392560.0,Currency units
+Total Quantity Sold,1368534.0,Units
+Total Products,30.0,Products
+Total Current Stock,19303266.0,Units
+Inventory Value,281292677410.0,Currency units
+Overstock Combinations,180.0,Product-Branch combinations
+Below Reorder Level,0.0,Product-Branch combinations
+Total IN,20397795.0,Units
+Total OUT,1124832.0,Units
+Total Adjustments,66990.0,Units
+Total Throughput,21522627.0,Units
+On-Time Delivery Rate,80.40684234858992,%
+Late Delivery Rate,15.104022191400832,%
+Early Deliveries,971.0,Purchase orders
+Conflicting Stock Combinations,0.0,Product-Branch combinations

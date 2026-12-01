@@ -1,0 +1,181 @@
+product_id,branch_id,product_name,branch_name,current_stock,reorder_level,max_stock,unit_cost,inventory_value,stock_status_calculated
+P021,AHM001,Boom Cylinder BC-400,Ahmedabad West Hub,108168,110,554,35600,3850780800,Overstock
+P028,AHM001,Light Assembly LA-18,Ahmedabad West Hub,101538,78,368,1450,147230100,Overstock
+P003,PUN001,Air Filter AF-120,Pune Distribution,118139,72,359,820,96873980,Overstock
+P028,PUN001,Light Assembly LA-18,Pune Distribution,105401,100,522,1450,152831450,Overstock
+P029,KOL001,Pressure Sensor PS-90,Kolkata East Depot,105010,57,299,2750,288777500,Overstock
+P014,KOL001,Transmission Assembly TA-800,Kolkata East Depot,105994,106,519,68500,7260589000,Overstock
+P022,PUN001,Control Valve CV-75,Pune Distribution,111353,119,487,12800,1425318400,Overstock
+P024,PUN001,Track Roller TR-60,Pune Distribution,110555,41,232,7400,818107000,Overstock
+P006,AHM001,Alternator ALT-500,Ahmedabad West Hub,107359,62,291,8650,928655350,Overstock
+P019,AHM001,Swing Motor SWM-350,Ahmedabad West Hub,105387,85,378,31200,3288074400,Overstock
+P006,KOL001,Alternator ALT-500,Kolkata East Depot,109176,33,181,8650,944372400,Overstock
+P028,CHN001,Light Assembly LA-18,Chennai South Hub,103464,43,198,1450,150022800,Overstock
+P011,HYD001,Hydraulic Cylinder HC-200,Hyderabad Logistics,107771,46,244,21500,2317076500,Overstock
+P005,DEL001,Fuel Injector FI-220,Delhi Central,110862,94,463,6350,703973700,Overstock
+P004,AHM001,Track Chain TC-45,Ahmedabad West Hub,99909,104,430,32500,3247042500,Overstock
+P017,DEL001,Fan Belt FB-30,Delhi Central,112971,93,479,320,36150720,Overstock
+P029,HYD001,Pressure Sensor PS-90,Hyderabad Logistics,112739,76,324,2750,310032250,Overstock
+P013,DEL001,Seal Kit SK-15,Delhi Central,108520,48,249,950,103094000,Overstock
+P014,DEL001,Transmission Assembly TA-800,Delhi Central,111321,72,384,68500,7625488500,Overstock
+P002,HYD001,Engine Oil Filter OF-90,Hyderabad Logistics,121013,78,383,450,54455850,Overstock
+P006,PUN001,Alternator ALT-500,Pune Distribution,111016,69,356,8650,960288400,Overstock
+P028,HYD001,Light Assembly LA-18,Hyderabad Logistics,102248,47,199,1450,148259600,Overstock
+P022,HYD001,Control Valve CV-75,Hyderabad Logistics,112997,46,226,12800,1446361600,Overstock
+P016,PUN001,Radiator RD-250,Pune Distribution,103006,74,371,7800,803446800,Overstock
+P014,PUN001,Transmission Assembly TA-800,Pune Distribution,113386,33,164,68500,7766941000,Overstock
+P025,HYD001,Cabin Glass CG-20,Hyderabad Logistics,113613,26,133,5600,636232800,Overstock
+P030,PUN001,Fuel Pump FP-350,Pune Distribution,112388,52,283,16400,1843163200,Overstock
+P004,KOL001,Track Chain TC-45,Kolkata East Depot,110042,44,187,32500,3576365000,Overstock
+P012,HYD001,Brake Pad BP-40,Hyderabad Logistics,106209,42,241,1800,191176200,Overstock
+P015,AHM001,Engine Block EB-600,Ahmedabad West Hub,105135,28,131,95500,10040392500,Overstock
+P006,HYD001,Alternator ALT-500,Hyderabad Logistics,109564,84,472,8650,947728600,Overstock
+P011,PUN001,Hydraulic Cylinder HC-200,Pune Distribution,108691,31,138,21500,2336856500,Overstock
+P026,PUN001,Grease Cartridge GC-5,Pune Distribution,105190,36,189,180,18934200,Overstock
+P008,PUN001,Bucket Tooth BT-10,Pune Distribution,99151,33,147,340,33711340,Overstock
+P018,CHN001,Wheel Rim WR-24,Chennai South Hub,113318,98,564,8200,929207600,Overstock
+P017,PUN001,Fan Belt FB-30,Pune Distribution,104847,63,331,320,33551040,Overstock
+P008,DEL001,Bucket Tooth BT-10,Delhi Central,106667,116,572,340,36266780,Overstock
+P018,KOL001,Wheel Rim WR-24,Kolkata East Depot,96607,59,284,8200,792177400,Overstock
+P025,KOL001,Cabin Glass CG-20,Kolkata East Depot,110579,113,499,5600,619242400,Overstock
+P010,DEL001,Turbocharger TB-900,Delhi Central,106895,43,220,28900,3089265500,Overstock
+P026,DEL001,Grease Cartridge GC-5,Delhi Central,103678,28,186,180,18662040,Overstock
+P011,DEL001,Hydraulic Cylinder HC-200,Delhi Central,112300,85,369,21500,2414450000,Overstock
+P014,HYD001,Transmission Assembly TA-800,Hyderabad Logistics,111315,71,377,68500,7625077500,Overstock
+P007,KOL001,Hydraulic Hose HH-60,Kolkata East Depot,99463,93,438,980,97473740,Overstock
+P023,HYD001,Idler Wheel IW-55,Hyderabad Logistics,105798,31,134,9200,973341600,Overstock
+P013,KOL001,Seal Kit SK-15,Kolkata East Depot,105381,44,233,950,100111950,Overstock
+P024,HYD001,Track Roller TR-60,Hyderabad Logistics,101998,86,415,7400,754785200,Overstock
+P027,HYD001,O-Ring Set OR-50,Hyderabad Logistics,104746,46,211,260,27233960,Overstock
+P021,HYD001,Boom Cylinder BC-400,Hyderabad Logistics,99466,56,263,35600,3540989600,Overstock
+P003,HYD001,Air Filter AF-120,Hyderabad Logistics,106658,95,422,820,87459560,Overstock
+P025,CHN001,Cabin Glass CG-20,Chennai South Hub,110058,112,564,5600,616324800,Overstock
+P020,KOL001,Pivot Pin PP-12,Kolkata East Depot,99570,61,355,750,74677500,Overstock
+P016,AHM001,Radiator RD-250,Ahmedabad West Hub,110893,33,164,7800,864965400,Overstock
+P015,KOL001,Engine Block EB-600,Kolkata East Depot,96547,116,508,95500,9220238500,Overstock
+P022,CHN001,Control Valve CV-75,Chennai South Hub,109061,44,227,12800,1395980800,Overstock
+P001,CHN001,Hydraulic Pump HP-300,Chennai South Hub,99373,62,311,18950,1883118350,Overstock
+P018,DEL001,Wheel Rim WR-24,Delhi Central,114627,106,508,8200,939941400,Overstock
+P030,AHM001,Fuel Pump FP-350,Ahmedabad West Hub,103248,46,231,16400,1693267200,Overstock
+P027,DEL001,O-Ring Set OR-50,Delhi Central,106775,31,193,260,27761500,Overstock
+P009,AHM001,Starter Motor SM-700,Ahmedabad West Hub,95731,61,333,11450,1096119950,Overstock
+P003,CHN001,Air Filter AF-120,Chennai South Hub,107840,62,365,820,88428800,Overstock
+P015,DEL001,Engine Block EB-600,Delhi Central,100967,75,387,95500,9642348500,Overstock
+P023,AHM001,Idler Wheel IW-55,Ahmedabad West Hub,114558,90,434,9200,1053933600,Overstock
+P003,DEL001,Air Filter AF-120,Delhi Central,104884,44,190,820,86004880,Overstock
+P029,DEL001,Pressure Sensor PS-90,Delhi Central,108622,33,174,2750,298710500,Overstock
+P030,KOL001,Fuel Pump FP-350,Kolkata East Depot,103465,73,365,16400,1696826000,Overstock
+P011,KOL001,Hydraulic Cylinder HC-200,Kolkata East Depot,109669,113,582,21500,2357883500,Overstock
+P027,PUN001,O-Ring Set OR-50,Pune Distribution,112683,70,376,260,29297580,Overstock
+P002,DEL001,Engine Oil Filter OF-90,Delhi Central,108628,57,261,450,48882600,Overstock
+P007,CHN001,Hydraulic Hose HH-60,Chennai South Hub,108692,77,434,980,106518160,Overstock
+P019,KOL001,Swing Motor SWM-350,Kolkata East Depot,88853,30,141,31200,2772213600,Overstock
+P023,KOL001,Idler Wheel IW-55,Kolkata East Depot,111851,49,273,9200,1029029200,Overstock
+P021,PUN001,Boom Cylinder BC-400,Pune Distribution,105385,59,287,35600,3751706000,Overstock
+P023,PUN001,Idler Wheel IW-55,Pune Distribution,108328,40,198,9200,996617600,Overstock
+P007,PUN001,Hydraulic Hose HH-60,Pune Distribution,110464,72,459,980,108254720,Overstock
+P030,DEL001,Fuel Pump FP-350,Delhi Central,103131,64,336,16400,1691348400,Overstock
+P012,DEL001,Brake Pad BP-40,Delhi Central,119923,98,489,1800,215861400,Overstock
+P021,DEL001,Boom Cylinder BC-400,Delhi Central,115902,59,257,35600,4126111200,Overstock
+P027,AHM001,O-Ring Set OR-50,Ahmedabad West Hub,108337,51,294,260,28167620,Overstock
+P002,PUN001,Engine Oil Filter OF-90,Pune Distribution,101623,41,180,450,45730350,Overstock
+P026,AHM001,Grease Cartridge GC-5,Ahmedabad West Hub,103793,89,445,180,18682740,Overstock
+P026,HYD001,Grease Cartridge GC-5,Hyderabad Logistics,108348,75,314,180,19502640,Overstock
+P003,AHM001,Air Filter AF-120,Ahmedabad West Hub,102501,82,475,820,84050820,Overstock
+P027,KOL001,O-Ring Set OR-50,Kolkata East Depot,100477,79,385,260,26124020,Overstock
+P007,AHM001,Hydraulic Hose HH-60,Ahmedabad West Hub,106222,50,267,980,104097560,Overstock
+P019,PUN001,Swing Motor SWM-350,Pune Distribution,109388,36,207,31200,3412905600,Overstock
+P008,KOL001,Bucket Tooth BT-10,Kolkata East Depot,99461,43,262,340,33816740,Overstock
+P002,AHM001,Engine Oil Filter OF-90,Ahmedabad West Hub,110279,36,179,450,49625550,Overstock
+P029,PUN001,Pressure Sensor PS-90,Pune Distribution,109429,40,225,2750,300929750,Overstock
+P004,PUN001,Track Chain TC-45,Pune Distribution,104859,55,265,32500,3407917500,Overstock
+P028,KOL001,Light Assembly LA-18,Kolkata East Depot,104851,76,437,1450,152033950,Overstock
+P026,KOL001,Grease Cartridge GC-5,Kolkata East Depot,101412,74,445,180,18254160,Overstock
+P005,PUN001,Fuel Injector FI-220,Pune Distribution,108488,89,436,6350,688898800,Overstock
+P002,KOL001,Engine Oil Filter OF-90,Kolkata East Depot,107584,105,511,450,48412800,Overstock
+P010,PUN001,Turbocharger TB-900,Pune Distribution,114565,48,267,28900,3310928500,Overstock
+P001,KOL001,Hydraulic Pump HP-300,Kolkata East Depot,103808,94,475,18950,1967161600,Overstock
+P020,PUN001,Pivot Pin PP-12,Pune Distribution,102734,24,140,750,77050500,Overstock
+P016,KOL001,Radiator RD-250,Kolkata East Depot,97829,49,277,7800,763066200,Overstock
+P012,PUN001,Brake Pad BP-40,Pune Distribution,112603,68,308,1800,202685400,Overstock
+P015,PUN001,Engine Block EB-600,Pune Distribution,106048,43,210,95500,10127584000,Overstock
+P013,PUN001,Seal Kit SK-15,Pune Distribution,104221,25,133,950,99009950,Overstock
+P025,PUN001,Cabin Glass CG-20,Pune Distribution,110083,68,300,5600,616464800,Overstock
+P021,KOL001,Boom Cylinder BC-400,Kolkata East Depot,100829,102,485,35600,3589512400,Overstock
+P022,KOL001,Control Valve CV-75,Kolkata East Depot,99690,105,513,12800,1276032000,Overstock
+P009,PUN001,Starter Motor SM-700,Pune Distribution,111320,56,345,11450,1274614000,Overstock
+P018,PUN001,Wheel Rim WR-24,Pune Distribution,111530,55,293,8200,914546000,Overstock
+P001,PUN001,Hydraulic Pump HP-300,Pune Distribution,109389,70,349,18950,2072921550,Overstock
+P009,DEL001,Starter Motor SM-700,Delhi Central,102816,57,261,11450,1177243200,Overstock
+P007,DEL001,Hydraulic Hose HH-60,Delhi Central,119439,79,383,980,117050220,Overstock
+P005,AHM001,Fuel Injector FI-220,Ahmedabad West Hub,108136,37,175,6350,686663600,Overstock
+P013,CHN001,Seal Kit SK-15,Chennai South Hub,106476,56,307,950,101152200,Overstock
+P001,DEL001,Hydraulic Pump HP-300,Delhi Central,115928,59,340,18950,2196835600,Overstock
+P016,HYD001,Radiator RD-250,Hyderabad Logistics,106040,35,177,7800,827112000,Overstock
+P010,HYD001,Turbocharger TB-900,Hyderabad Logistics,110225,62,307,28900,3185502500,Overstock
+P007,HYD001,Hydraulic Hose HH-60,Hyderabad Logistics,112543,93,548,980,110292140,Overstock
+P022,DEL001,Control Valve CV-75,Delhi Central,110752,68,315,12800,1417625600,Overstock
+P019,HYD001,Swing Motor SWM-350,Hyderabad Logistics,100008,81,350,31200,3120249600,Overstock
+P025,AHM001,Cabin Glass CG-20,Ahmedabad West Hub,97512,64,328,5600,546067200,Overstock
+P018,HYD001,Wheel Rim WR-24,Hyderabad Logistics,112953,78,322,8200,926214600,Overstock
+P029,CHN001,Pressure Sensor PS-90,Chennai South Hub,101572,33,173,2750,279323000,Overstock
+P020,DEL001,Pivot Pin PP-12,Delhi Central,104360,31,140,750,78270000,Overstock
+P030,HYD001,Fuel Pump FP-350,Hyderabad Logistics,104611,53,268,16400,1715620400,Overstock
+P006,DEL001,Alternator ALT-500,Delhi Central,99358,43,234,8650,859446700,Overstock
+P006,CHN001,Alternator ALT-500,Chennai South Hub,110681,41,181,8650,957390650,Overstock
+P020,CHN001,Pivot Pin PP-12,Chennai South Hub,113260,105,454,750,84945000,Overstock
+P002,CHN001,Engine Oil Filter OF-90,Chennai South Hub,105885,102,465,450,47648250,Overstock
+P015,HYD001,Engine Block EB-600,Hyderabad Logistics,110035,56,226,95500,10508342500,Overstock
+P008,HYD001,Bucket Tooth BT-10,Hyderabad Logistics,101753,93,467,340,34596020,Overstock
+P016,DEL001,Radiator RD-250,Delhi Central,104189,84,434,7800,812674200,Overstock
+P026,CHN001,Grease Cartridge GC-5,Chennai South Hub,108895,36,181,180,19601100,Overstock
+P024,DEL001,Track Roller TR-60,Delhi Central,116412,99,469,7400,861448800,Overstock
+P021,CHN001,Boom Cylinder BC-400,Chennai South Hub,100867,71,319,35600,3590865200,Overstock
+P023,DEL001,Idler Wheel IW-55,Delhi Central,113718,73,313,9200,1046205600,Overstock
+P015,CHN001,Engine Block EB-600,Chennai South Hub,113851,91,370,95500,10872770500,Overstock
+P017,CHN001,Fan Belt FB-30,Chennai South Hub,106266,59,300,320,34005120,Overstock
+P009,CHN001,Starter Motor SM-700,Chennai South Hub,111456,89,387,11450,1276171200,Overstock
+P016,CHN001,Radiator RD-250,Chennai South Hub,112003,71,309,7800,873623400,Overstock
+P005,CHN001,Fuel Injector FI-220,Chennai South Hub,114267,68,336,6350,725595450,Overstock
+P004,CHN001,Track Chain TC-45,Chennai South Hub,103984,58,339,32500,3379480000,Overstock
+P014,CHN001,Transmission Assembly TA-800,Chennai South Hub,114302,60,303,68500,7829687000,Overstock
+P008,CHN001,Bucket Tooth BT-10,Chennai South Hub,108381,104,477,340,36849540,Overstock
+P030,CHN001,Fuel Pump FP-350,Chennai South Hub,105447,46,246,16400,1729330800,Overstock
+P019,CHN001,Swing Motor SWM-350,Chennai South Hub,100413,86,566,31200,3132885600,Overstock
+P012,CHN001,Brake Pad BP-40,Chennai South Hub,107886,54,274,1800,194194800,Overstock
+P024,CHN001,Track Roller TR-60,Chennai South Hub,107215,44,204,7400,793391000,Overstock
+P010,CHN001,Turbocharger TB-900,Chennai South Hub,113425,44,191,28900,3277982500,Overstock
+P027,CHN001,O-Ring Set OR-50,Chennai South Hub,97973,33,133,260,25472980,Overstock
+P004,DEL001,Track Chain TC-45,Delhi Central,110145,57,267,32500,3579712500,Overstock
+P025,DEL001,Cabin Glass CG-20,Delhi Central,109936,54,310,5600,615641600,Overstock
+P028,DEL001,Light Assembly LA-18,Delhi Central,106744,81,353,1450,154778800,Overstock
+P019,DEL001,Swing Motor SWM-350,Delhi Central,118200,37,208,31200,3687840000,Overstock
+P024,AHM001,Track Roller TR-60,Ahmedabad West Hub,107810,104,425,7400,797794000,Overstock
+P017,AHM001,Fan Belt FB-30,Ahmedabad West Hub,109921,99,542,320,35174720,Overstock
+P008,AHM001,Bucket Tooth BT-10,Ahmedabad West Hub,109281,85,430,340,37155540,Overstock
+P014,AHM001,Transmission Assembly TA-800,Ahmedabad West Hub,105345,32,171,68500,7216132500,Overstock
+P010,AHM001,Turbocharger TB-900,Ahmedabad West Hub,115149,43,245,28900,3327806100,Overstock
+P022,AHM001,Control Valve CV-75,Ahmedabad West Hub,103495,54,254,12800,1324736000,Overstock
+P020,HYD001,Pivot Pin PP-12,Hyderabad Logistics,102636,64,273,750,76977000,Overstock
+P001,AHM001,Hydraulic Pump HP-300,Ahmedabad West Hub,106714,77,455,18950,2022230300,Overstock
+P011,CHN001,Hydraulic Cylinder HC-200,Chennai South Hub,110667,50,233,21500,2379340500,Overstock
+P018,AHM001,Wheel Rim WR-24,Ahmedabad West Hub,101420,89,438,8200,831644000,Overstock
+P029,AHM001,Pressure Sensor PS-90,Ahmedabad West Hub,97606,49,267,2750,268416500,Overstock
+P005,HYD001,Fuel Injector FI-220,Hyderabad Logistics,112865,62,341,6350,716692750,Overstock
+P023,CHN001,Idler Wheel IW-55,Chennai South Hub,107267,53,231,9200,986856400,Overstock
+P013,HYD001,Seal Kit SK-15,Hyderabad Logistics,111295,86,412,950,105730250,Overstock
+P001,HYD001,Hydraulic Pump HP-300,Hyderabad Logistics,108772,71,417,18950,2061229400,Overstock
+P013,AHM001,Seal Kit SK-15,Ahmedabad West Hub,98687,25,150,950,93752650,Overstock
+P004,HYD001,Track Chain TC-45,Hyderabad Logistics,109943,62,363,32500,3573147500,Overstock
+P012,AHM001,Brake Pad BP-40,Ahmedabad West Hub,106861,32,156,1800,192349800,Overstock
+P017,HYD001,Fan Belt FB-30,Hyderabad Logistics,117058,26,172,320,37458560,Overstock
+P020,AHM001,Pivot Pin PP-12,Ahmedabad West Hub,102706,54,270,750,77029500,Overstock
+P009,HYD001,Starter Motor SM-700,Hyderabad Logistics,100071,101,436,11450,1145812950,Overstock
+P010,KOL001,Turbocharger TB-900,Kolkata East Depot,100989,61,294,28900,2918582100,Overstock
+P024,KOL001,Track Roller TR-60,Kolkata East Depot,112198,58,242,7400,830265200,Overstock
+P012,KOL001,Brake Pad BP-40,Kolkata East Depot,109625,67,368,1800,197325000,Overstock
+P017,KOL001,Fan Belt FB-30,Kolkata East Depot,108003,72,344,320,34560960,Overstock
+P003,KOL001,Air Filter AF-120,Kolkata East Depot,110093,80,386,820,90276260,Overstock
+P011,AHM001,Hydraulic Cylinder HC-200,Ahmedabad West Hub,101291,66,410,21500,2177756500,Overstock
+P009,KOL001,Starter Motor SM-700,Kolkata East Depot,110547,35,201,11450,1265763150,Overstock
+P005,KOL001,Fuel Injector FI-220,Kolkata East Depot,104202,83,357,6350,661682700,Overstock
